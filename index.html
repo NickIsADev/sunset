@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ducky</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="tailwind.config.js"></script>
+        <link rel="stylesheet" href="global.css">
+    </head>
+    <body class="min-h-screen bg-black text-white antialiased font-sans">
+        <div class="hearts" id="hearts" aria-hidden="true"></div>
+        <div class="hearts-overlay" aria-hidden="true"></div>
+        <main class="relative min-h-screen flex flex-col items-center justify-center px-6 py-24 text-center">
+            <img src="wordmark.png" alt="Ducky" class="w-64 md:w-80 h-auto mb-10">
+            <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                <a href="https://data.duckybot.xyz/" class="px-6 py-3 rounded-full backdrop-blur-sm bg-yellow/50 text-ink font-semibold hover:bg-yellow/55 transition-colors duration-200">Manage your Data</a>
+                <a href="https://discord.gg/asdjiafjud" class="px-6 py-3 rounded-full backdrop-blur-sm border border-white/50 bg-white/5 text-white font-semibold hover:bg-white/10 transition-colors duration-200">Learn more</a>
+            </div>
+            <p class="text-base md:text-lg text-white/70 max-w-2xl text-left leading-relaxed indent-8">
+                On August 11th, 2026, the inevitable decision was made: <b class="text-white">Ducky has been shutdown</b>. Over the past few months, interest and motivation for this project has significantly decayed. To put it lightly, progress has been very slow; the team is unmotivated, and has lost most if not all interest in ERLC due to other commitments, whether it be a real paying job, school and academic studies, or pursuing other hobbies. Not to mention, the codebase is unnecessarily complex and messy (code written from day one still exists), which makes it nearly impossible for development to be enjoyable, and certainly not something that can be expected from a team of voluntary developers.
+            </p>
+            <div class="w-[21rem] max-w-[50%] h-px bg-white/20 my-8 mx-auto"></div>
+            <p class="text-base md:text-lg text-white/70 max-w-2xl text-left leading-relaxed indent-8">
+                <b class="text-white">To Ducky Plus+ & supporters:</b> We are very grateful to everyone that financially supported Ducky, whether it was real-world currency or via Robux. Thank you to all that purchased Ducky Plus+ or donated. All of Ducky's expenses have been covered and we were able to give members of our team large payouts for their contributions.
+
+                As a reminder, section 5 of Ducky's terms of service states that all purchases are final and non-refundable. Therefore, no refunds will be made.
+            </p>
+            <div class="w-[21rem] max-w-[50%] h-px bg-white/20 my-8 mx-auto"></div>
+            <p class="text-base md:text-lg text-white/70 max-w-2xl text-left leading-relaxed indent-8">
+                <b class="text-white">Regarding your data & migration:</b> We created a simple tool to quickly export and/or delete your data, which includes blacklist, plus subscriptions, exportables, guild/server configurations, Discord <-> Roblox account links, and usersettings. Only data related to you (where your ID is found) will be exported/deleted. For guild (server) data, only the physical owner of the server is able to manage it. You can find the website <a href="https://data.duckybot.xyz/" class="text-pond hover:text-pond/80 transition-colors duration-200">here</a>.
+                <br></br>
+                You should be able to use the exported data to migrate to another service, such as <a href="https://melonly.xyz" class="text-melonly font-bold hover:text-melonly/80 transition-colors duration-200">Melonly</a>.
+                <br></br>
+                ERLC API keys have already been fully deleted from our database, and a Global API Key deactivation has been requested.
+            </p>
+            <div class="w-[21rem] max-w-[50%] h-px bg-white/20 my-8 mx-auto"></div>
+            <p class="text-base md:text-lg text-white/70 max-w-2xl text-left leading-relaxed indent-8">
+                <b class="text-white">Ducky v1 source code:</b> If you'd like to see the source code for Ducky v1, it has been published at the <a href="https://github.com/duckyerlc/Ducky-opensource" class="text-pond hover:text-pond/80 transition-colors duration-200">DuckyERLC/Ducky-opensource</a> repository under the GNU Affero General Public License v3.0. Please read the README and license prior to accessing or modifying the source code.
+            </p>
+            <div class="w-[21rem] max-w-[50%] h-px bg-white/20 my-8 mx-auto"></div>
+            <p class="text-base md:text-lg text-white/70 max-w-2xl text-left leading-relaxed indent-8">
+                <b class="text-white">Thank you.</b> Ducky would not be where it was if it wasn't for its users, supporters, and community, so thank you for being a part of this. Whether you're a team member, tester, suggester, member, or even competitor, you have all helped in some way to fuel Ducky into the market. However, what started as a fun side project has become way more than we want to handle.
+            </p>
+            <div class="w-[21rem] max-w-[50%] h-px bg-white/20 my-8 mx-auto"></div>
+            <p class="text-xl text-white/70">
+                On behalf of the entire team, <b class="text-white">thank you for the journey.</b>
+                <span class="inline-block">&#x1F49B;</span>
+            </p>
+        </main>
+        <script src="hearts.js"></script>
+    </body>
+</html>
